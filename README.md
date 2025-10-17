@@ -3,7 +3,7 @@
 A modern and fully responsive **digital agency website** built with **HTML, CSS, and JavaScript**.  
 Designed to showcase creative services, recent projects, and client testimonials with a clean, professional layout optimised for performance and accessibility.
 
-🌍 **Live Demo:** [https://nexus-agency.netlify.app](https://nexus-agency.netlify.app)  
+🌍 **Live Demo:** [https://nexus-agency.netlify.app](https://nexus-webagency.netlify.app)  
 💻 **GitHub Repository:** [https://github.com/adiadila123/nexus-agency](https://github.com/adiadila123/nexus-agency)
 
 ---
